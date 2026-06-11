@@ -6,6 +6,6 @@ def twoSum(nums, target):
             return [seen[resDiff],i]
         seen[num] = i
 
-nums = [2, 7, 11, 15]
-target = 9
+nums = [2, 11, 12,7, 15]
+target = 14
 print("Answer:",twoSum(nums, target))
